@@ -1,54 +1,35 @@
-# Code Book 
-This code book includes information about the source data, the Processing after collecting the data and some information about the variables of the resulting data sets.
-##Process 
-
-1. Start Fresh by deleting other variables in R workspace, Download data-set and unzip.
+# Final-Assignment
+###Final Assignment (Getting and Cleaning data)
 
 
-2. Read Activity Lablels and Features.
+This project is for final assignment on Coursera Course(Getting and Cleaning Data):-
 
 
-3. Pick only those Features which are on mean or standard deviations and their names.
+ https://www.coursera.org/learn/data-cleaning/peer/FIZtT/getting-and-cleaning-data-course-project 
 
 
-4. Read the datasets for train and test . Merge and summarize based on subject and activity.
+###Assignment Submission Files:-
+
+* [README.md](https://github.com/gouravawasthi/Final-Assignment/blob/master/README.md) 
+* [CodeBook.md](https://github.com/gouravawasthi/Final-Assignment/blob/master/Code%20Book)
+* [run_analysis.R](https://github.com/gouravawasthi/Final-Assignment/blob/master/run_analysis.R)
 
 
-5. Change activity as factor with levels as activity labels.
+###Instructions
+
+1. Load RStudio and set your working directory using setwd("YOURDIRECTORY")
+
+2. Checkout the code using 'git checkout https://github.com/gouravawasthi/Final-Assignment YOURDIRECTORY'
+
+3. Load the R script using source("run_analysis.R")
+
+4. After execution of the script has finished, you will see tidy.txt in current R directory.
+
+###Dependencies
+
+The R script assumes you have 'reshape2' installed using install.packages("reshape2")
 
 
-6. Write data to file tidy.txt.
+#### More Information
 
-Please refer to [run_analysis.R](https://github.com/gouravawasthi/Final-Assignment/blob/master/run_analysis.R) for implementation details.
-
-
-subject: 1 to 30 each representing a participant in the study
-
-
-activity: The activity that the subject was doing at the time of the measurement
-
-Variable -> ("BodyAccmeanX", "BodyAccmeanY", "BodyAccmeanZ", "BodyAccstdX", 
-"BodyAccstdY", "BodyAccstdZ", "GravityAccmeanX", "GravityAccmeanY", 
-"GravityAccmeanZ", "GravityAccstdX", "GravityAccstdY", "GravityAccstdZ", 
-"BodyAccJerkmeanX", "BodyAccJerkmeanY", "BodyAccJerkmeanZ", "BodyAccJerkstdX", 
-"BodyAccJerkstdY", "BodyAccJerkstdZ", "BodyGyromeanX", "BodyGyromeanY", 
-"BodyGyromeanZ", "BodyGyrostdX", "BodyGyrostdY", "BodyGyrostdZ", 
-"BodyGyroJerkmeanX", "BodyGyroJerkmeanY", "BodyGyroJerkmeanZ", 
-"BodyGyroJerkstdX", "BodyGyroJerkstdY", "BodyGyroJerkstdZ", "BodyAccMagmean", 
-"BodyAccMagstd", "GravityAccMagmean", "GravityAccMagstd", "BodyAccJerkMagmean", 
-"BodyAccJerkMagstd", "BodyGyroMagmean", "BodyGyroMagstd", "BodyGyroJerkMagmean", 
-"BodyGyroJerkMagstd", "BodyAccmeanX", "BodyAccmeanY", "BodyAccmeanZ", 
-"BodyAccstdX", "BodyAccstdY", "BodyAccstdZ", "BodyAccmeanFreqX", 
-"BodyAccmeanFreqY", "BodyAccmeanFreqZ", "BodyAccJerkmeanX", "BodyAccJerkmeanY", 
-"BodyAccJerkmeanZ", "BodyAccJerkstdX", "BodyAccJerkstdY", "BodyAccJerkstdZ", 
-"BodyAccJerkmeanFreqX", "BodyAccJerkmeanFreqY", "BodyAccJerkmeanFreqZ", 
-"BodyGyromeanX", "BodyGyromeanY", "BodyGyromeanZ", "BodyGyrostdX", 
-"BodyGyrostdY", "BodyGyrostdZ", "BodyGyromeanFreqX", "BodyGyromeanFreqY", 
-"BodyGyromeanFreqZ", "BodyAccMagmean", "BodyAccMagstd", "BodyAccMagmeanFreq", 
-"BodyBodyAccJerkMagmean", "BodyBodyAccJerkMagstd", "BodyBodyAccJerkMagmeanFreq", 
-"BodyBodyGyroMagmean", "BodyBodyGyroMagstd", "BodyBodyGyroMagmeanFreq", 
-"BodyBodyGyroJerkMagmean", "BodyBodyGyroJerkMagstd", "BodyBodyGyroJerkMagmeanFreq")
-
-
-
-Value : Numeric value of variables
+For more information on the data set, please refer to http://archive.ics.uci.edu/ml/datasets/Human+Activity+Recognition+Using+Smartphones
